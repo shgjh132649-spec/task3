@@ -1,0 +1,32 @@
+
+.you{
+     color:rgb(18, 193, 224);
+    font-family:cursive;
+text-align: center;
+text-transform: capitalize;
+}
+.paragraph{
+    font-family:cursive;
+line-height: 1.8;
+font-size:20px;
+text-align: center;
+     color:rgb(49, 15, 201);
+     white-space:normal;
+     text-transform: capitalize;
+}
+.body{
+    background-color:rgb(64, 64, 78);
+}
+p {
+    font-family: Arial, "Times New Roman", sans-serif;
+    font-style: italic;
+    text-align: center;
+}
+q {
+  quotes: "«" "»" "‹" "›";
+}
+.joo{
+    font-size: 30px;
+    text-decoration: none;
+    color: dimgrey;
+}
